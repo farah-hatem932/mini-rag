@@ -8,10 +8,10 @@ class ProjectController(BaseController):
     def __init__(self):
         super().__init__()
 
-    def get_project_path(self, project_id: str):#bt2aked en el project_id mwgod lw msh mwgod a3mlo create 
+    def get_project_path(self, project_id: str):
         project_dir = os.path.join(
             self.files_dir,
-            project_id
+            str(project_id)
         )
 
         if not os.path.exists(project_dir):
